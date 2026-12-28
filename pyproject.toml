@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinstream"
+version = "0.1.0"
+description = "Pinstream for Python: stream-style GPIO pin control (<< / >>)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Low Copyright Custom License v2.4 (see LICENSE)" }
+authors = [{ name = "kururin-ittyan" }]
+keywords = ["gpio", "pinstream", "raspberry-pi", "gpiod"]
+
+[project.optional-dependencies]
+gpiod = ["gpiod>=2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/kururin-ittyan/PinstreamPython"
+Repository = "https://github.com/kururin-ittyan/PinstreamPython"
+Issues = "https://github.com/kururin-ittyan/PinstreamPython/issues"
